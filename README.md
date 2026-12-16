@@ -48,6 +48,4 @@ Exact match penalizes valid paraphrases; only one training seed is available; no
 
 Patel, Megha Punamchand (2026). *When the Answer Is in the Prompt: Diagnosing Label-Based Shortcuts in BART Factual Revision Selection*. Independent research manuscript.
 
-## Licensing
 
-No license is granted for original repository code at this stage. Third-party data retains its original applicable terms. Add a code license only after selecting one, separately from dataset licensing.
