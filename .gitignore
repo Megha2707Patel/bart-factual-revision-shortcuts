@@ -1,0 +1,14 @@
+# Generated artifacts and local secrets
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*.safetensors
+*.pt
+*.bin
+checkpoints/
+wandb/
+runs/
+.DS_Store
